@@ -1,0 +1,1 @@
+LAB_WEEK_06 - RecyclerView sample\nKotlin, minSdk 24, CardView, Glide, clickable items, swipe to delete.\nImport into Android Studio, Sync Gradle, Run.
